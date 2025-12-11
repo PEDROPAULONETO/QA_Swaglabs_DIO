@@ -2,7 +2,7 @@
 
 ## A. Fluxo de Trabalho de QA (Integrado ao Desenvolvimento)
 
-Este fluxo é tipicamente usado em metodologias ágeis como Scrum ou Kanban.
+Este fluxo é tipicamente usado em metodologias ágeis (Scrum).
 
 | Etapa | Responsável Principal | Descrição |
 | :--- | :--- | :--- |
